@@ -5,11 +5,5 @@
     "src/components/ui/**/*.tsx",
     "src/config/*.ts"
   ],
-  "project": ["src/**/*.{ts,tsx,css}"],
-  "ignoreDependencies": [
-    "@tailwindcss/typography",
-    "@tanstack/react-form",
-    "@testing-library/dom",
-    "@testing-library/react"
-  ]
+  "project": ["src/**/*.{ts,tsx,css}"]
 }
