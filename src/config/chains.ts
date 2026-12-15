@@ -4,11 +4,7 @@ import { base, mainnet } from "viem/chains";
 export type Platform = "polkadot" | "ethereum" | "solana";
 
 export type ChainId =
-	| "bittensor"
-	| "bittensorEvm"
-	| "ethereum"
-	| "base"
-	| "solana";
+	"bittensor" | "bittensorEvm" | "ethereum" | "base" | "solana";
 
 export type ChainDef = {
 	id: ChainId;
