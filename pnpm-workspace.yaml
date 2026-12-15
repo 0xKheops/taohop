@@ -7,5 +7,8 @@ allowBuilds:
   workerd: false
 
 overrides:
-  # GHSA-ggr8-5vv4-36mx: write-package (via @polkadot-api/cli) pins deepmerge-ts ^7
-  write-package>deepmerge-ts: ^8.0.2
+  # @talismn/crypto (via @talismn/orb) pins these exactly; align them with polkadot-api's so the bundle keeps one copy
+  "@talismn/crypto>@noble/hashes": ^2.5.0
+  "@talismn/crypto>@scure/base": ^2.5.1
+  # viem pins @noble/hashes 1.8.0 exactly; keep bs58check (via @talismn/crypto) on the same copy
+  bs58check>@noble/hashes: 1.8.0
